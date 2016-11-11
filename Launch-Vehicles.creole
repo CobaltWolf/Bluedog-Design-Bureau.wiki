@@ -1,9 +1,15 @@
 Payload capacity (kg)
 
+Tested at full throttle (thrust reduced in VAB where appropriate), no restarts on non-restartable engines, fairings held to > 60,000 meters. Full reduced where necessary when TWR limits payload.
+
 |=Name |= Real LEO |= LKO |= KEO |
 |Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | x |
-|Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 | x |
+|Vanguard/Viklun //*1// | [[9 | http://astronautix.com/v/vanguard.html]] | 278 | x |
 |Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | x |
-|Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 1,260 | x |
+|Thor/Fenris\\Agena/Belle A //*2// | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 776 | x |
+|Thor/Fenris\\Agena/Belle B //*2// | [[400 | http://www.astronautix.com/t/thoragenab.html]] | 1,548 | x |
+|Athena/Minerva 1 | [[820 | http://www.astronautix.com/a/athena-1.html]] | 1,580 | x |
+|Athena/Minerva 2 | [[2,065 | http://www.astronautix.com/a/athena-2.html]] | 2,550 | x |
 
-end
+# //2 stage Vanguard/Able//
+# //Fenris-460 tank left empty for Thor Dm-19//
