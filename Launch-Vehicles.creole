@@ -1,0 +1,9 @@
+Payload capacity (kg)
+
+|=Name |= Real LEO |= LKO |= KEO |
+|Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | x |
+|Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 | x |
+|Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | x |
+|Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 1,260 | x |
+
+end
