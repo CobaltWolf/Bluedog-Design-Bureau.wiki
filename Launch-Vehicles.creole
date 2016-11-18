@@ -10,7 +10,7 @@ Tested at full throttle (thrust reduced in VAB where appropriate), no restarts o
 |Thor/Fenris\\Agena/Belle B //*4-5// | [[400 | http://www.astronautix.com/t/thoragenab.html]] | 1,548 | 516 |
 |Athena/Minerva 1 | [[820 | http://www.astronautix.com/a/athena-1.html]] | 1,580 | 776 |
 |Athena/Minerva 2 | [[2,065 | http://www.astronautix.com/a/athena-2.html]] | 2,550 | 1,580 |
-|Titan/Prometheus II | [[3,100 | http://www.astronautix.com/t/titanii.html]] | 5,450 | x |
+|Titan/Prometheus II | [[3,100 | http://www.astronautix.com/t/titanii.html]] | 5,450 | 3,128 |
 
 # // 4x Micro RCS Boom added to second stage for stability//
 # //2 stage Vanguard/Able//
