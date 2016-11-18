@@ -2,15 +2,18 @@ Payload capacity (kg)
 
 Tested at full throttle (thrust reduced in VAB where appropriate), no restarts on non-restartable engines, fairings held to > 60,000 meters. Fuel reduced where necessary when TWR limits payload.
 
-|=Name |= Real LEO |= LKO |= KEO |
-|Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | x |
-|Vanguard/Viklun //*1// | [[9 | http://astronautix.com/v/vanguard.html]] | 278 | x |
-|Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | x |
-|Thor/Fenris\\Agena/Belle A //*2// | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 776 | x |
-|Thor/Fenris\\Agena/Belle B //*2// | [[400 | http://www.astronautix.com/t/thoragenab.html]] | 1,548 | x |
-|Athena/Minerva 1 | [[820 | http://www.astronautix.com/a/athena-1.html]] | 1,580 | x |
-|Athena/Minerva 2 | [[2,065 | http://www.astronautix.com/a/athena-2.html]] | 2,550 | x |
+|=Name |= Real LEO |= LKO |= LKO 3.0x |
+|Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | 110 //*1// |
+|Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 //*2// | 100 //*3// |
+|Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | 50 |
+|Thor/Fenris\\Agena/Belle A //*4// | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 776 | 178 |
+|Thor/Fenris\\Agena/Belle B //*4-5// | [[400 | http://www.astronautix.com/t/thoragenab.html]] | 1,548 | 516 |
+|Athena/Minerva 1 | [[820 | http://www.astronautix.com/a/athena-1.html]] | 1,580 | 776 |
+|Athena/Minerva 2 | [[2,065 | http://www.astronautix.com/a/athena-2.html]] | 2,550 | 1,580 |
 |Titan/Prometheus II | [[3,100 | http://www.astronautix.com/t/titanii.html]] | 5,450 | x |
 
+# // 4x Micro RCS Boom added to second stage for stability//
 # //2 stage Vanguard/Able//
+# //3 stage Vanguard/Able/Alcyone//
 # //Fenris-460 tank left empty for Thor Dm-19//
+# //At >1x Agena A built with two "60" tanks, Agena B/D built with one "200" and one "60" tank//
