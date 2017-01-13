@@ -13,7 +13,7 @@ Tested at full throttle (thrust reduced in VAB where appropriate), no restarts o
 |Thorad/Fenris\\(LT Thor, 3x Castor)\\Agena/Belle D | [[3,000 | http://www.astronautix.com/t/thoradslv-2gagenad.html]] | x | 1,256 |
 |Athena/Minerva 1 | [[820 | http://www.astronautix.com/a/athena-1.html]] | 1,580 | 776 |
 |Athena/Minerva 2 | [[2,065 | http://www.astronautix.com/a/athena-2.html]] | 2,550 | 1,580 |
-|Delta/Daleth II 7320 | [[2,800 | http://spaceflight101.com/spacerockets/delta-ii-7320/]] | xxx | 2,100 |
+|Delta/Daleth II 7320 | [[2,800 | http://spaceflight101.com/spacerockets/delta-ii-7320/]] | 4,730 | 2,100 |
 |Delta/Daleth II 7920 | [[4,850 | http://spaceflight101.com/spacerockets/delta-ii-7920/]] | xxx | xxx |
 |Titan/Prometheus II | [[3,100 | http://www.astronautix.com/t/titanii.html]] | 5,450 | 3,128 |
 
