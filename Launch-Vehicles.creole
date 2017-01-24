@@ -3,8 +3,8 @@ Payload capacity (kg)
 Tested at full throttle (thrust reduced in VAB where appropriate), no restarts on non-restartable engines, fairings held to > 60,000 meters. Fuel reduced where necessary when TWR limits payload.
 
 |=Name |= Real LEO |= LKO |= LKO 3.0x |
-|Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | 110 //*1// |
-|Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 //*2// | 100 //*3// |
+|Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | 110 |
+|Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 //*1// | 100 //*2// |
 |Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | 50 |
 |Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | x | 250 |
 |Thor/Fenris\\Agena/Belle B | [[400 | http://www.astronautix.com/t/thoragenab.html]] | x | 644 |
@@ -17,6 +17,5 @@ Tested at full throttle (thrust reduced in VAB where appropriate), no restarts o
 |Delta/Daleth II 7920 | [[4,850 | http://spaceflight101.com/spacerockets/delta-ii-7920/]] | 6,830 | 2,600 |
 |Titan/Prometheus II | [[3,100 | http://www.astronautix.com/t/titanii.html]] | 5,450 | 3,128 |
 
-# // 4x Micro RCS Boom added to second stage for stability//
 # //2 stage Vanguard/Able//
 # //3 stage Vanguard/Able/Alcyone//
