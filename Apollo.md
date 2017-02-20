@@ -13,3 +13,15 @@ soon become available.
 
 ![Block II CSM](img/Apollo_Block_II.png)
 ![Block II CSM](img/Apollo_Block_II_Exploded.png)
+
+Block III
+---------
+The block III is a cut down Kane CSM for low orbit missions. 50% shorter, and we stole the ascent engines off the latest batch of Sina MEMs, to cut  costs. Hopefully nobody'll notice.
+
+![Block III CSM](img/Apollo_Block_III.png)
+![Block III CSM](img/Apollo_Block_III_Exploded.png)
+
+### Block III+
+We tried fitting 5 astronauts into the Kane CSM, but they complained about it being "too cramped". After an unfortunate incident where one of the crew bumped a throttle lever with his foot, sending the craft into deep space, we finally caved and attached ~~a large barrel~~ an extra habitation space.
+
+![Block III+ CSM](img/Apollo_Block_III+.png)
