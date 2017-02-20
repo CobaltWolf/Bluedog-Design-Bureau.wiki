@@ -25,3 +25,10 @@ The block III is a cut down Kane CSM for low orbit missions. 50% shorter, and we
 We tried fitting 5 astronauts into the Kane CSM, but they complained about it being "too cramped". After an unfortunate incident where one of the crew bumped a throttle lever with his foot, sending the craft into deep space, we finally caved and attached ~~a large barrel~~ an extra habitation space.
 
 ![Block III+ CSM](img/Apollo_Block_III+.png)
+
+Block V
+-------
+The latest and greatest in spacecraft technology, the Block V Kane CSM features amore powerful engine and a set of solar panels, extending it's range to allow for more advanced misssions.
+
+![Block V CSM](img/Apollo_Block_V.png)
+![Block V CSM](img/Apollo_Block_V_Exploded.png)
