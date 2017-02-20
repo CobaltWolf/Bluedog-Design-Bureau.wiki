@@ -10,3 +10,6 @@ orbiter, then modified for a Direct Ascent Mun landing, before being pressed int
 service for Munar Orbit Rendezvous. The flexibility of the design is testament to its
 superb engineering. Using the Block 2 as a starting point, a number of variants will
 soon become available.
+
+![Block II CSM](img/Apollo_Block_II.png)
+![Block II CSM](img/Apollo_Block_II_Exploded.png)
