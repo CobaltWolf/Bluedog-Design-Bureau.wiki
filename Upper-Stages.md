@@ -1,6 +1,8 @@
 Upper Stages
 ============
 
+_Note on interstages:_ Interstages attach to hidden nodes in the engine mounts. Using interstages allows for much more flexibility that decouplers and autoshrouds.
+
 Able-Derived (AJ10)
 ----------------------
 ### Alpha (Able)
