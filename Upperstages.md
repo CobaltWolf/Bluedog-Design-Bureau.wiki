@@ -1,36 +1,56 @@
 Upper Stages
 ============
 
-Alpha (Able)
-------------
+Able-Derived (*AJ-10*)
+----------------------
+### Alpha (*Able*)
 
 The Alpha upper stage is the first real upper stage created by BDB aming to
 provied better range and efficiency to launch probes. Alpha upper stage use the same
 “Alpha” engine as the second stage of the original Viklun rocket
 ![Able](img/Able.png)
 
-Alphastar (Ablestar)
---------------------
+### Alphastar (*Ablestar*)
 
 ![Ablestar](img/Ablestar.png)
 
-Belle (Agena)
--------------
+### Metis (*Transtage*)
+The Metis Transtage uses a unique design where the fuel
+tanks are side by side, rather than stacked vertically. By extending down on either
+side of the uprated Alphastar engines, the fuel capacity remains roughly the
+same while overall length is reduced. It includes monopropellant and RCS thrusters.
+![Transtage](img/Transtage.png)
 
-### Agena A
+### Daleth-K (*Delta-K*)
+
+The Daleth-K Transtage is an advanced upper stage using storable propellants.
+While still using an engine descended from the venerable Alphastar, it uses all
+new tankage and a unique fairing base.
+
+![Delta-K](img/Delta-K.png)
+Belle (*Agena*)
+---------------
+
+### Belle A
 
 ![Agena A](img/Agena_A.png)
 
-### Agena B
+### Belle B
 
 ![Agena B](img/Agena_B.png)
 
-### Agena D
+### Belle D
 
 ![Agena D](img/Agena_D.png)
 
-Delta-K
--------
-The DALETH-K TRANSTAGE is an advanced upper stage using storable propellants.
-While still using an engine descended from the venerable ALPHASTAR, it uses all
-new tankage and a unique fairing base.
+Vejur (*Vega*)
+--------------
+
+![Vega](img/Vega.png)
+
+Cryogenic
+---------
+
+### Inon (*Centaur*)
+
+#### Inon-D
