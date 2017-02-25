@@ -54,3 +54,13 @@ Cryogenic
 ### Inon (*Centaur*)
 
 #### Inon-D
+
+![Centaur-D](img/Centaur-D.png)
+
+#### Inon-G
+
+![Centaur-G](img/Centaur-G.png)
+
+#### Inon-T
+
+![Centaur-T](img/Centaur-T.png)
