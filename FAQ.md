@@ -14,8 +14,8 @@ Make sure you have [CommunityResourcePack](http://forum.kerbalspaceprogram.com/i
 ### I don't have the scout/advanced Apollo/other cool parts people are showing off in the thread.
 Those parts are still in development. If you want them, download the latest [dev version](https://github.com/CobaltWolf/Bluedog-Design-Bureau/archive/master.zip) _Warning! These are unstable, unfinished, unbalanced, **and will probably break your saves!**_
 
-### The parts are really overpowered! I managed to take a Mercury to the Mun, and that shouldn't happen.
-The parts in BDB are balanced and scaled against the stock parts. Unfortuantely, due to KSP's tiny solar system, that means that the rockets you build will be more powerful than their real world counterparts. For realistic balance, use a 2x or 3x system rescale mod, such as [KScale2](http://forum.kerbalspaceprogram.com/index.php?/topic/112905-kscale2-1202-5th-may-2016/)
+### The parts are really overpowered! I managed to take a ~~Mercury~~Hermes to ~~Mercury~~Moho.
+The parts in BDB are balanced and scaled against the stock parts. Unfortunately, due to KSP's tiny solar system, that means that the rockets you build will be more powerful than their real world counterparts. For realistic balance, use a 2x or 3x system rescale mod, such as [KScale2](http://forum.kerbalspaceprogram.com/index.php?/topic/112905-kscale2-1202-5th-may-2016/)
 
 ### What parts go to which rocket? They all have weird names, and I'm so confused.
 The parts all have kerbalized names, like the planets in KSP. There's a list of the real names, and how to build real rockets, in the [~~manuel~~manual](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html). In addition, there's an optional real names config in the `BD_Extras (No Warranty)` folder, though it might not cover all the latest parts.
