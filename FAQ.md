@@ -21,4 +21,4 @@ The parts in BDB are balanced and scaled against the stock parts. Unfortunately,
 The parts all have kerbalized names, like the planets in KSP. There's a list of the real names, and how to build real rockets, in the [~~manuel~~manual](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html). In addition, there's an optional real names config in the `BD_Extras (No Warranty)` folder, though it might not cover all the latest parts.
 
 ### Mercury-Redstone/Hermes-Etoh can't reach space
-Your TWR is too low. Empty the upper checkered tank. Or add more boosters. Your choice.
+Your TWR is too low. Empty the upper checkered tank - which, in real life, was actually structural with some avionics. Or add more boosters. Your choice.
