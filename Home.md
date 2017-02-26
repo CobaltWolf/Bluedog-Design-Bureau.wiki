@@ -1,5 +1,7 @@
 Welcome to the Bluedog-Design-Bureau wiki!
 
+[**Manuel**](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html)
+
 Assembly Instructions
 ---------------------
 Confused about how to build the rockets?
