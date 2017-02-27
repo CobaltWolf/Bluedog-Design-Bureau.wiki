@@ -2,7 +2,7 @@ Welcome to the Bluedog-Design-Bureau wiki!
 
 [~~Manual~~**Manuel**](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html)
 
-Assembly Instructions
+Assembly Guides
 ---------------------
 Confused about how to build the rockets?
 * [Early rockets](Early-rockets)
@@ -15,3 +15,5 @@ Confused about how to build the rockets?
  * Early craft and probes
  * Gemini and MOL
  * [Apollo](Apollo)
+
+These aren't the only ways you can assemble the parts, Feel free to let your imaginations run wild, and create whatever you want. These instructions are for building real-life historical (and some alternate-historical) designs.
