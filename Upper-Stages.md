@@ -1,10 +1,20 @@
 Upper Stages
 ============
 
-_Note on interstages:_ Interstages attach to hidden nodes in the engine mounts. Using interstages allows for much more flexibility that decouplers and autoshrouds.
+*Note on interstages:* Interstages attach to hidden nodes in the engine mounts. Using interstages allows for much more flexibility that decouplers and autoshrouds.
+
+Vicenza (Sargeant)
+-------------------
+
+When searching for a cheap solution for helping small probes reach orbital velocity
+and beyond, BDB engineers came up with a solution that used clusters of Vicenza
+solid rocket boosters in an 11-3-1 configuration. The design was later encased in a
+fairing for the Chryslus II rocket. Refer to diagrams for staging information.
+
+![Sargeant](img/Sargeant.png)
 
 Able-Derived (AJ10)
-----------------------
+-------------------
 ### Alpha (Able)
 
 The Alpha upper stage is the first real upper stage created by BDB aming to
@@ -30,8 +40,9 @@ While still using an engine descended from the venerable Alphastar, it uses all
 new tankage and a unique fairing base.
 
 ![Delta-K](img/Delta-K.png)
+
 Belle (Agena)
----------------
+-------------
 
 ### Belle A
 
@@ -46,7 +57,7 @@ Belle (Agena)
 ![Agena D](img/Agena_D.png)
 
 Vejur (Vega)
---------------
+------------
 
 ![Vega](img/Vega.png)
 
