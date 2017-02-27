@@ -6,20 +6,24 @@ Viklun (Vanguard)
 
 The Viklun launch vehicle is the very first rocket provided by BDB, a small and cheap
 launcher able to loft only the lightest of payloads. Viklun consists of a Viking-50
-powered first stage and an Alpha second stage, which is optimized for vacuum use
+powered first stage and an [Alpha](Upper-Stages#alpha-able) second stage, which is optimized for vacuum use
 only.
 
 ![Vanguard](img/Vanguard_Exploded.png)
 
+Upper stage: [Alpha (Able)](Upper-Stages#alpha-able)
+
 Etoh (Redstone)
 ---------------
 
-One of the earliest missiles developed, the Sandstone, known as Eto in its civilian
+One of the earliest missiles developed, the Sandstone, known as Etoh in its civilian
 variants, runs on an exciting mix of oxygen and alcohol. While fairly underpowered
 in terms of thrust and Isp, which limits it’s possibilities for expansion, it is
 fairly cheap and available in large supply.
 
 ![Redstone](img/Redstone.png)
+
+Upper stage: [Vicenza (Sargeant)](Upper-Stages#vicenza-sargeant)
 
 Rousette (Diamant)
 ------------------
