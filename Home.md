@@ -6,11 +6,11 @@ Assembly Instructions
 ---------------------
 Confused about how to build the rockets?
 * [Early rockets](Early-rockets)
-* [Upper stages](Upper-Stages)
 * Atlas
 * Thor/Delta
 * Titan
 * Saturn
+* [Upper stages](Upper-Stages)
 * Payloads
  * Early craft and probes
  * Gemini and MOL
