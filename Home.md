@@ -15,3 +15,9 @@ Confused about how to build the rockets?
  * Early craft and probes
  * Gemini and MOL
  * [Apollo](Apollo)
+
+<map id="primary" name="primary">
+  <area shape="circle" coords="75,75,75" href="left.html">
+  <area shape="circle" coords="275,75,75" href="right.html">
+</map>
+<img usemap="#primary" src="http://placehold.it/350x150" alt="350 x 150 pic">
