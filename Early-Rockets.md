@@ -1,6 +1,3 @@
-Early Rockets
-=============
-
 Viklun (Vanguard)
 -----------------
 

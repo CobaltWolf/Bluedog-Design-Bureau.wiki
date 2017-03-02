@@ -1,6 +1,3 @@
-Upper Stages
-============
-
 *Note on interstages:* Interstages attach to hidden nodes in the engine mounts. Using interstages allows for much more flexibility that decouplers and autoshrouds.
 
 Vicenza (Sargeant)

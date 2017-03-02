@@ -1,6 +1,3 @@
-Kane (Apollo)
-============
-
 Block II
 --------
 Our flagship spacecraft is the Káne-11 CSM. The Block 1 configuration was abandoned
