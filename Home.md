@@ -12,7 +12,7 @@ Confused about how to build the rockets?
 * Saturn
 * [Upper stages](Upper-Stages)
 * Payloads
- * Early craft and probes
+ * [Early craft and probes](Early-Craft)
  * Gemini and MOL
  * [Apollo](Kane-(Apollo))
 
