@@ -1,6 +1,6 @@
 *Note on interstages:* Interstages attach to hidden nodes in the engine mounts. Using interstages allows for much more flexibility that decouplers and autoshrouds.
 
-Vicenza (Sargeant)
+Vicenza (Sergeant)
 -------------------
 
 When searching for a cheap solution for helping small probes reach orbital velocity
