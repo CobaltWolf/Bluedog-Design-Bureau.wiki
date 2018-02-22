@@ -64,6 +64,7 @@ Belle (Agena)
 ![Agena A](img/Agena_A.png)
 
 ### Belle B
+_(obsolete graphic - use the Belle-200B Liquid Fuel Tank)_
 
 ![Agena B](img/Agena_B.png)
 
