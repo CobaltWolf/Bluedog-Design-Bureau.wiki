@@ -21,7 +21,7 @@ On top of the Base goes various combinations of Medium, Small, and Tapered
 tanks. The combinations to use for the most prolific Atlas launchers are
 listed below, organized by engine type.
 
-There is a single sustainer engine, and three upgrades to the booster engines
+There is a single sustainer engine, and two upgrades to the booster engines
 representing the LR79-5, LR79-7 and RS56-OBA. Starting with Atlas III the
 stage and a half section is replaced by the single part RD-180 engine. The
 model of the RD-180 can be switched to fit either the Atlas III tank or the
