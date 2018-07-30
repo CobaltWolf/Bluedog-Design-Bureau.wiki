@@ -6,7 +6,7 @@ Assembly Guides
 ---------------------
 Confused about how to build the rockets?
 * [Early rockets](Early-rockets)
-* Atlas
+* [Atlas](Atlas)
 * Thor/Delta
 * [Titan](Prometheus-(Titan))
 * Saturn
