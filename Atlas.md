@@ -18,7 +18,8 @@ and the booster fairing with twin booster engines. The verniers go on the
 flat spot on side of the tank.
 
 On top of the Base goes various combinations of Medium, Small, and Tapered
-tanks. The combinations to use are listed below, organized by engine type.
+tanks. The combinations to use for the most prolific Atlas launchers are
+listed below, organized by engine type.
 
 There is a single sustainer engine, and three upgrades to the booster engines
 representing the LR79-5, LR79-7 and RS56-OBA. Starting with Atlas III the
@@ -30,7 +31,7 @@ First Generation (LR79-5)
 -------------------------
 
 **LV3-A**
-Construction: B M T Agena A, B, or D.
+Construction: **B**ase **M**edium **T**apered Agena A, B, or D.
 
 **LV3-B**
 Construction: B M T Mercury Capsule
@@ -39,3 +40,28 @@ Construction: B M T Mercury Capsule
 Construction: B M M Centaur D
 
 ![Parts](img/Atlas-LR79-5.png)
+_LV3-A, LV3_B, and LV3-C_
+
+Second Generation (LR79-7)
+--------------------------
+
+**SLV3**
+Construction: B M T Agena D
+
+**SLV3-A**
+Construction: B M S T Agena D
+
+**SLV3-B**
+Construction: B M M Agena D inside fairing
+
+**SLV3-C**
+Construction: B M M Centaur D
+
+**SLV3-D**
+Construction: B M M Centaur D-1A
+
+**Atlas I**
+Construction: B M M S Centaur D-1A
+
+![Parts](img/Atlas-LR79-7.png)
+_SLV3-A, SLV3-B, SLV3-C, SLV3-D, Atlas I_
