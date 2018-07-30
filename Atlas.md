@@ -83,9 +83,10 @@ Atlas II uses a straight fairing.
 
 Atlas IIA uses the 2.5m fairing base.
 
-Atlas IIAS adds 4x Castor 4 boosters. The boosters are ignited in pairs. The second
-pair is ignited after the first pair jettisons. The booster engines will be held on
-to longer than usual due to the heavier payloads.
+Atlas IIAS adds 4x Castor-4 solids which are ignited in pairs. The first pair is
+ignited on the ground, and the second pair shortly after the first pair burns out.
+Then the first pair is jettisoned. After the second pair burns out and is jettisoned,
+the booster engines may be held on to longer than usual due to the heavier payloads.
 
 ![Parts](img/Atlas-RS56.png)
 _Atlas II and Atlas IIAS_
