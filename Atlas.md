@@ -42,7 +42,7 @@ Construction: B M M Centaur D
 ![Parts](img/Atlas-LR79-5.png)
 _LV3-A, LV3_B, and LV3-C_
 
-Second Generation (LR79-7)
+First Upgrade (LR79-7)
 --------------------------
 
 **SLV3**
@@ -64,4 +64,22 @@ Construction: B M M Centaur D-1A
 Construction: B M M S Centaur D-1A
 
 ![Parts](img/Atlas-LR79-7.png)
-_SLV3-A, SLV3-B, SLV3-C, SLV3-D, Atlas I_
+_SLV-3, SLV3-A, SLV3-B, SLV3-C, SLV3-D, and Atlas I_
+
+Second Upgrade(RS56-OBA)
+--------------------------
+
+**Atlas II/IIA**
+Vernier engines are removed to make room for strap on boosters and replaced
+by a single roll control thruster placed on the Centaur interstage.
+
+Construction: B M M M Centaur II
+_Straight fairing for Atlas II, 2.5m base for Atlas IIA_
+
+**Atlas IIAS**
+Construction: B M M M Centaur II
+4X Castor 4 booster
+_2.5m fairing base_
+
+![Parts](img/Atlas-RS56.png)
+_Atlas II and Atlas IIAS_
