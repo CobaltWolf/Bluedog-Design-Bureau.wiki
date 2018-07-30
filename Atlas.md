@@ -44,7 +44,7 @@ Construction: B M T Mercury Capsule
 Construction: B M M Centaur D
 
 ![Parts](img/Atlas-LR79-5.png)
-_LV3-A, LV3_B, and LV3-C_
+_LV3-A, LV3-B, and LV3-C_
 
 First Upgrade (LR79-7)
 --------------------------
@@ -83,7 +83,9 @@ Atlas II uses a straight fairing.
 
 Atlas IIA uses the 2.5m fairing base.
 
-Atlas IIAS adds 4x Castor 4 boosters.
+Atlas IIAS adds 4x Castor 4 boosters. The boosters are ignited in pairs. The second
+pair is ignited after the first pair jettisons. The booster engines will be held on
+to longer than usual due to the heavier payloads.
 
 ![Parts](img/Atlas-RS56.png)
 _Atlas II and Atlas IIAS_
