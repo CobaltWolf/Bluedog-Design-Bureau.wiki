@@ -2,8 +2,8 @@ Atlas stage and a half designs (Bossart)
 ----------------------------------------
 
 General rule for staging Atlas 1.5 stage rockets: Jettison the booster stage
-at 2 1/2 to 3 Gs. This should occur around 30 seocnds of fuel remaining. With
-the booster engines gone burn time will extend to about 2 minutes and the
+at 2 1/2 to 3 Gs. This should occur with around 30 seconds of fuel remaining.
+With the booster engines gone burn time will extend to about 2 minutes and the
 sustainer will be pushing you at about 1 G.
 
 Construction
@@ -13,7 +13,7 @@ Construction
 
 All Atlas D derived (stage and a half) designs are built from a common set
 of parts. The large fuel tank is the base for all of the versions. Attached
-to the bottom of it is the adapter tanks with the single sustainer engine,
+to the bottom of it is the adapter tank with the single sustainer engine,
 and the booster fairing with twin booster engines. The verniers go on the
 flat spot on side of the tank.
 
@@ -26,6 +26,10 @@ representing the LR79-5, LR79-7 and RS56-OBA. Starting with Atlas III the
 stage and a half section is replaced by the single part RD-180 engine. The
 model of the RD-180 can be switched to fit either the Atlas III tank or the
 Atlas V CCB tank.
+
+For second stages, Agena sees heavy use in the early days, while Centaur is
+continuously upgraded alongside Atlas. Atlas-Centaur is a capable platform for
+moderate geostationary and interplanetary payloads.
 
 First Generation (LR79-5)
 -------------------------
@@ -66,20 +70,35 @@ Construction: B M M S Centaur D-1A
 ![Parts](img/Atlas-LR79-7.png)
 _SLV-3, SLV3-A, SLV3-B, SLV3-C, SLV3-D, and Atlas I_
 
-Second Upgrade(RS56-OBA)
+Second Upgrade (RS56-OBA)
 --------------------------
 
-**Atlas II/IIA**
 Vernier engines are removed to make room for strap on boosters and replaced
 by a single roll control thruster placed on the Centaur interstage.
 
+**Atlas II all versions**
 Construction: B M M M Centaur II
-_Straight fairing for Atlas II, 2.5m base for Atlas IIA_
 
-**Atlas IIAS**
-Construction: B M M M Centaur II
-4X Castor 4 booster
-_2.5m fairing base_
+Atlas II uses a straight fairing.
+
+Atlas IIA uses the 2.5m fairing base.
+
+Atlas IIAS adds 4x Castor 4 boosters.
 
 ![Parts](img/Atlas-RS56.png)
 _Atlas II and Atlas IIAS_
+
+Single Stage Core (RD-180)
+--------------------------
+
+With two engines available throughout the burn Atlas III needs neither vernier
+engines or roll control thrusters.
+
+**Atlas IIIA**
+Construction: B M M M M Centaur II
+
+**Atlas IIIB**
+Construction: B M M M M Centaur V (Common Centaur)
+
+![Parts](img/Atlas-RD180.png)
+_Atlas IIIA, IIIB and Atlas V_
