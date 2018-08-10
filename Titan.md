@@ -21,7 +21,7 @@ solid boosters due to the weight.
 <div>
 <h2>Titan I</h2>
 <p>
-<IMG SRC="img/Titan%20I.png" height="750" width="116" align="right" /> 
+<IMG SRC="img/Titan%20I.png" align="right" /> 
 
 Though the real Titan I never orbited anything, this version is quite OP and
 will put payloads in to orbit. Comes with a 1.5m fairing base or a "warhead"
@@ -35,7 +35,7 @@ probe core with a materials bay experiment built in.
 <div>
 <h2>Titan II</h2>
 <p>
-<IMG SRC="img/Titan%20II.png" height="750" width="116" align="right" /> 
+<IMG SRC="img/Titan%20II.png" align="right" /> 
 
 There are 3 variants of the Titan II. The famous Gemini Launch Vehicle, the
 ICBM, warhead not included but there is a special fairing base for it, and
@@ -55,7 +55,7 @@ up Titan and Gemini until these parts are updated.
 <div>
 <h2>Titan III</h2>
 <p>
-<IMG SRC="img/Titan%20III.png" height="750" width="116" align="right" /> 
+<IMG SRC="img/Titan%20III.png" align="right" /> 
 
 The Titan III core is Titan II tanks fitted with Titan IV engines, and topped with a Transtage (Prometheus-T) third stage. [Variants](http://www.spacelaunchreport.com/titanflew.html) will swap out the third stage for an Agena D or Centaur D-1, or use no third stage at all. A pair of 1205 boosters (Prometheus-III-5) are typical. 
 
