@@ -17,28 +17,40 @@ There are three generations of engine pairs with switchable models, and five
 generations of large solid boosters. Auto struts or KJR are mandatory when using the
 solid boosters due to the weight.
 
-<TABLE><TR valign="top">
-<TD>
-<h2>Titan I ICBM</h2>
 
-Though the real Titan I never orbited anything, this version is quite OP and will put payloads in to orbit. Comes with a 1.5m fairing base or a "warhead" probe core with a materials bay experiment built in. 
+<div>
+<h2>Titan I</h2>
+<p>
+<IMG SRC="img/Titan%20I.png" height="750" width="116" align="right" /> 
 
-</TD><TD align="center" width="280">
-<IMG SRC="img/Titan%20I.png" height="750" width="165" /> 
-</TD>
-</TR>
+Though the real Titan I never orbited anything, this version is quite OP and
+will put payloads in to orbit. Comes with a 1.5m fairing base or a "warhead"
+probe core with a materials bay experiment built in. 
 
-<TR valign="top">
-<TD>
+<br clear="both">
+</p>
+</div>
+
+
+<div>
 <h2>Titan II</h2>
+<p>
+<IMG SRC="img/Titan%20II.png" height="750" width="116" align="right" /> 
 
-There are 3 variants of the Titan II. The famous Gemini Launch Vehicle, the ICBM, warhead not included but there is a special fairing base for it, and the Titan 23G which uses the Atlas (Bossart) 1.875m fairing for the optional Star 37 third stage and payload. Titan II is also a bit op, but the extra fuel weight works against it. For best results reduce the second stage fuel to 65%, and the first stage fuel to 90%. Also reduce the second stage thrust to 63% to extend the burn time so there is no coast before reaching orbit. Or if you prefer the TitanII_GLV folder in Extras contains a patch that will clean up Titan and Gemini until these parts are updated. 
+There are 3 variants of the Titan II. The famous Gemini Launch Vehicle, the
+ICBM, warhead not included but there is a special fairing base for it, and
+the Titan 23G which uses the Atlas (Bossart) 1.875m fairing for the optional
+Star 37 third stage and payload. Titan II is also a bit op, but the extra
+fuel weight works against it. For best results reduce the second stage fuel
+to 65%, and the first stage fuel to 90%. Also reduce the second stage thrust
+to 63% to extend the burn time so there is no coast before reaching orbit. Or
+if you prefer the TitanII_GLV folder in Extras contains a patch that will clean
+up Titan and Gemini until these parts are updated. 
 
-</TD><TD align="center">
-<IMG SRC="img/Titan%20II.png" height="750" width="237" /> 
-</TD>
-</TR>
-</table>
+<br clear="both">
+</p>
+</div>
+
 
 <div>
 <h2>Titan III</h2>
@@ -51,6 +63,7 @@ The Titan III core is Titan II tanks fitted with Titan IV engines, and topped wi
 </p>
 </div>
 
+
 <div>
 <h2>Titan IV</h2>
 <p>
@@ -59,5 +72,4 @@ The Titan III core is Titan II tanks fitted with Titan IV engines, and topped wi
 Outside of the Saturn family and possibly the proposed Atlas V Heavy, the Titan IV carries the heaviest payload to orbit in this mod. The Titan IV brings it's own set of larger core tanks, and a pair of 1207 boosters (Prometheus-III-7) for the Titan IVA, or a pair of SRBU's (Prometheus-IV-SRBU) for the Titan IVB. A Centaur T third stage is installed inside the large fairing. Titan IV launches with the boosters only, then air starts the core first stage 30 seconds before the boosters burn out. 
 
 </p>
-
 </div>
