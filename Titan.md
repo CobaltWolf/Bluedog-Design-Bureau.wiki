@@ -17,19 +17,19 @@ There are three generations of engine pairs with switchable models, and five
 generations of large solid boosters. Auto struts or KJR are mandatory when using the
 solid boosters due to the weight.
 
-<TABLE style="vertical-align: text-top;"><TR>
+<TABLE><TR valign="top">
 <TD>
 Titan I ICBM
 ------------
 
 Though the real Titan I never orbited anything, this version is quite OP and will put payloads in to orbit. Comes with a 1.5m fairing base or a "warhead" probe core with a materials bay experiment built in. 
 
-</TD><TD>
+</TD><TD width="280">
 <IMG SRC="img/Titan%20I.png" height="750" width="165" /> 
 </TD>
 </TR>
 
-<TR>
+<TR valign="top">
 <TD>
 Titan II
 --------
@@ -41,7 +41,7 @@ There are 3 variants of the Titan II. The famous Gemini Launch Vehicle, the ICBM
 </TD>
 </TR>
 
-<TR>
+<TR valign="top">
 <TD>
 
 Titan III
@@ -54,7 +54,7 @@ The Titan III core is Titan II tanks fitted with Titan IV engines, and topped wi
 </TD>
 </TR>
 
-<TR>
+<TR valign="top">
 <TD>
 
 Titan IV
