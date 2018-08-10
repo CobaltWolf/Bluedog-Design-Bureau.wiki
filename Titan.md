@@ -17,7 +17,7 @@ There are three generations of engine pairs with switchable models, and five
 generations of large solid boosters. Auto struts or KJR are mandatory when using the
 solid boosters due to the weight.
 
-<TABLE border="0"><TR valign="top">
+<TABLE class="mine"><TR valign="top">
 <TD>
 <h2>Titan I ICBM</h2>
 
