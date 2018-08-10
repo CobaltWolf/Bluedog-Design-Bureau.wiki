@@ -43,9 +43,10 @@ There are 3 variants of the Titan II. The famous Gemini Launch Vehicle, the ICBM
 <div>
 <h2>Titan III</h2>
 <p>
+<IMG SRC="img/Titan%20III.png" height="750" width="116" align="right" /> 
+
 The Titan III core is Titan II tanks fitted with Titan IV engines, and topped with a Transtage (Prometheus-T) third stage. [Variants](http://www.spacelaunchreport.com/titanflew.html) will swap out the third stage for an Agena D or Centaur D-1, or use no third stage at all. A pair of 1205 boosters (Prometheus-III-5) are typical. 
 
-<IMG SRC="img/Titan%20III.png" height="750" width="116" align="right" /> 
 <br clear="both">
 </p>
 </div>
@@ -53,9 +54,9 @@ The Titan III core is Titan II tanks fitted with Titan IV engines, and topped wi
 <div>
 <h2>Titan IV</h2>
 <p>
-Outside of the Saturn family and possibly the proposed Atlas V Heavy, the Titan IV carries the heaviest payload to orbit in this mod. The Titan IV brings it's own set of larger core tanks, and a pair of 1207 boosters (Prometheus-III-7) for the Titan IVA, or a pair of SRBU's (Prometheus-IV-SRBU) for the Titan IVB. A Centaur T third stage is installed inside the large fairing. Titan IV launches with the boosters only, then air starts the core first stage 30 seconds before the boosters burn out. 
-
 <IMG SRC="img/Titan%20IVA.png" height="750" width="277" align="right" /> 
+
+Outside of the Saturn family and possibly the proposed Atlas V Heavy, the Titan IV carries the heaviest payload to orbit in this mod. The Titan IV brings it's own set of larger core tanks, and a pair of 1207 boosters (Prometheus-III-7) for the Titan IVA, or a pair of SRBU's (Prometheus-IV-SRBU) for the Titan IVB. A Centaur T third stage is installed inside the large fairing. Titan IV launches with the boosters only, then air starts the core first stage 30 seconds before the boosters burn out. 
 
 </p>
 
