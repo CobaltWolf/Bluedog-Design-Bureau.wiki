@@ -20,7 +20,7 @@ solid boosters due to the weight.
 Titan I ICBM
 ------------
 
-![Parts](img/Titan%20I.png) Though the real Titan I never orbited anything, this version is quite OP and will put payloads in to orbit. Comes with a 1.5m fairing base or a "warhead" probe core with a materials bay experiment built in. 
+<IMG SRC="img/Titan%20II.png" ALIGN="left" /> Though the real Titan I never orbited anything, this version is quite OP and will put payloads in to orbit. Comes with a 1.5m fairing base or a "warhead" probe core with a materials bay experiment built in. 
 
 Titan II
 --------
