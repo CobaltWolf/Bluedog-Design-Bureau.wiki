@@ -1,6 +1,6 @@
 Welcome to the Bluedog-Design-Bureau wiki!
 
-[~~Manual~~**Manuel**](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html)
+[~~Manual~~**Manuel**](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html) (outdated, last updated late 2016, still useful if pages haven't been made on the wiki)
 
 Assembly Guides
 ---------------------
