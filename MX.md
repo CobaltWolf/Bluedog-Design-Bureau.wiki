@@ -1,17 +1,42 @@
 Peacekeeper/MX Missile (Paxus) derived rockets
 ----------------------------------------------
 
-Intro to MX...
+Peacekeeper is a very high thrust rocket that will flip if not flown properly.
+Pitch over should begin right
+away after launch, ending at 65-75 degrees before hitting mach 1 (around 3000 meters),
+then follow the prograde marker keeping the angle of attack at a minimum. The second
+stage should be hot-staged at first stage burnout. Once above 25000 meters deviation
+from prograde should be safe. If a coast will be used before third stage ignition,
+the vessel should be returned to prograde again or it will tumble while still
+in the atmosphere.
+
+Athena's Castor 120 first stage is derived from the Peacekeeper SR-118 first stage,
+with the signifigant difference being the thrust, so the same part is used for both
+engines. When used on Athena the thrust slider should be set to 75% or as desired.
+This will lessen the dynamic pressure loads and permit more steering during ascent.
+
+All of these rockets require RCS turned on for roll control.
 
 Construction
 ------------
 
-Tags: mx, minotaur, athena
+The tags "mx", "minotaur", and "athena" work well to put the relevant parts on the pallet.
+There are 4 primary engines that are combined to make the two core stacks plus alternates.
+They are the dual role SR-118/Castor 120, SR-119, SR-120, and Castor 30. There is also 
+a Castor 30XL but it is not typically installed on these rockets.
+
+Peacekeeper, Minotaur and Athena each have a unique control unit that mounts below the 
+payload fairing and provides at a minimum vehicle roll control. To keep the parts simple 
+probe cores and commuications are not installed, but they could be added with a simple
+module manager patch if desired.
 
 Peacekeeper/MX Missile (Paxus)
 -------------------------
 
-Flavor text...
+A ballistic missile, the Peacekeeper was never an SLV, but it would be fine for that
+purpose. The first stage is the SR-118, second stage the SR-119, and third stage the SR-120.
+The fourth stage Post Boost Vehicle provides RCS for three axis control, and
+a small Liquid Fuel engine for insertion manuvers or a little extra deltaV.
 
 ![Peacekeeper](img/Peacekeeper.png)
 
@@ -19,20 +44,39 @@ Flavor text...
 Minotaur (Pulgasari)
 --------------------------
 
+Minotaur is built from decommisioned Peacekeeper missiles. The first three stages
+are unmodified (but usually painted white instead of black), and the stage 4 Post Boost Vehicle
+is replaced by the Guidance and Control Assembly. The GCA provides RCS for three axis 
+control. It has no propulsion of it's own, but the interior is hollow and can mount parts
+up to 0.9375m wide. There are two 
+interior node positions, recessed and flush mount, and a variable height interstage
+part adds up to 0.8 meters of vertical space.
+
 Minotaur 3, 4, 4+, 5, and 6...
 
 ![Minotaur 4+](img/Minotaur_4plus.png)
 
 Guidance and Control Assembly
 
-![Parts](img/Minotaur GCA.png)
+![Minotaur GCA](img/Minotaur_GCA.png)
 
 
 Athena (Minerva)
 --------------------------
 
-Athena I and II...
+Athena is a whole new vehicle rather than surplus missile parts. The first stage Castor 120
+is a civilian variant of
+the MX missile's SR-118. Athena I uses a Castor 120 first stage, and Castor 30 second stage.
+Athena II uses two Castor 120's, and a Castor 30 third stage.
+Both are topped with the Orbit Adjust Module (OAM) which provides RCS for three axis control,
+and a very small four nozzle Monopropellant engine for minor adjustments.
 
-![Parts](img/Athena.png)
+The Castor 120's are taylored to the mission, so the engine thrust slider should be set for 
+an appropriate acceleration on the first stage, and on the Athena II second stage. The Castor 30 
+stage uses a bell type thrust curve, with low initial thrust not reaching 100% until half fuel,
+then falling off again. The net effect is a slow buildup of acceleration for the first half of
+the burn, and somewhat steady acceleration the second half.
+
+![Athena](img/Athena.png)
 
 
