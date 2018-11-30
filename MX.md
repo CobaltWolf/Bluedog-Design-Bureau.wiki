@@ -2,8 +2,7 @@ Peacekeeper/MX Missile (Paxus) derived rockets
 ----------------------------------------------
 
 Peacekeeper is a very high thrust rocket that will flip if not flown properly.
-Pitch over should begin right
-away after launch, ending at 65-75 degrees before hitting mach 1 (around 3000 meters),
+Pitch over should begin right away after launch, ending at 65-75 degrees before hitting mach 1 (around 3000 meters),
 then follow the prograde marker keeping the angle of attack at a minimum. The second
 stage should be hot-staged at first stage burnout. Once above 25000 meters deviation
 from prograde should be safe. If a coast will be used before third stage ignition,
