@@ -18,7 +18,8 @@ Confused about how to build the rockets?
 
 These aren't the only ways you can assemble the parts, Feel free to let your imaginations run wild, and create whatever you want. These instructions are for building real-life historical (and some alternate-historical) designs.
 
-Downloads:
+Downloads
+---------
 
 [~~Manual~~**Manuel**](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html) (outdated, last updated late 2016, still useful if pages haven't been made on the wiki)
 
