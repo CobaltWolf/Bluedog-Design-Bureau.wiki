@@ -54,15 +54,19 @@ Minotaur 3, 4, 4+, 5, and 6...
 
 ![Minotaur 4+](img/Minotaur_4plus.png)
 
-Guidance and Control Assembly
+The GCA with a Star 48 attached to the Inner Node.
 
-![Minotaur GCA](img/Minotaur_GCA.png)
+![GCA Inner Node](img/GCA_InnerNode.gif)
+
+The GCA Inner Diameter.
+
+![GCA Inner Diameter](img/GCA_InnerDiameter.gif)
 
 
 Athena (Minerva)
 --------------------------
 
-Athena is a whole new vehicle rather than surplus missile parts. The first stage Castor 120
+Athena is a whole new vehicle rather than retired missile parts. The first stage Castor 120
 is a civilian variant of
 the MX missile's SR-118. Athena I uses a Castor 120 first stage, and Castor 30 second stage.
 Athena II uses two Castor 120's, and a Castor 30 third stage.
