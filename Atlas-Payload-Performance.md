@@ -17,17 +17,17 @@ The first Atlases were derived directly from ICBMs. Reduce the booster engines t
 **Atlas-B**
 Construction: B T
 
-![](https://i.imgur.com/zqM5Og4.png)
+![](https://i.imgur.com/qJd1RH3.png)
 
 **Atlas-D**
 Construction: B M T
 
-![](https://i.imgur.com/9hX0qlL.png)
+![](https://i.imgur.com/0or1QcI.png)
 
 **Atlas-D Able**
 Construction: B M T, Able (alpha)
 
-![](https://i.imgur.com/DrmKAeE.png)
+![](https://i.imgur.com/cQV3Xle.png)
 
 First Generation (LR79-5)
 -------------------------
@@ -35,37 +35,79 @@ First Generation (LR79-5)
 **LV3-B**
 Construction: B M T
 
+![](https://i.imgur.com/vDCs5Fn.png)
+
 **LV3-A Agena-A**
 Construction: B M T Agena-A
+
+![](https://i.imgur.com/TbFbmV9.png)
+
 **LV3-A Agena-B**
 Construction: B M T Agena-B
+
+![](https://i.imgur.com/ONwsOsk.png)
+
 **LV3-A Agena-D**
 Construction: B M T Agena-D
 
+![](https://i.imgur.com/07w71Bl.png)
 
 **LV3-C**
+Construction: B M M
+
+![](https://i.imgur.com/PDNjWUI.png)
+
 Construction: B M M Centaur-D
+
+![](https://i.imgur.com/zDzJytd.png)
+
+**LV3 Vega**
+Construction: B M M Vega
+
+![](https://i.imgur.com/PO5dM4r.png)
 
 First Upgrade (LR79-7)
 --------------------------
-
 **SLV3**
+Construction: B M T
+
+![](https://i.imgur.com/6BYDxTx.png)
+
+**SLV3 Agena-D**
 Construction: B M T Agena-D
 
+![](https://i.imgur.com/fU3zNfu.png)
+
+**SLV3 Burner-2**
+Construction: B M T Burner-2
+
+![](https://i.imgur.com/qkaOkSu.png)
+
 **SLV3-A**
+Construction: B M S T
+
+![](https://i.imgur.com/5YBDP5C.png)
+
+**SLV3-A Agena-D**
 Construction: B M S T Agena-D
+
+![](https://i.imgur.com/9vc7hoR.png)
 
 **SLV3-B**
 Construction: B M M Agena D
 
+![](https://i.imgur.com/lcWcYCe.png)
+
 **SLV3-C**
 Construction: B M M Centaur D
 
-**SLV3-D**
-Construction: B M M Centaur D-1A
+![](https://i.imgur.com/Gg9YNu2.png)
 
 **Atlas I**
 Construction: B M M S Centaur D-1A
 
+![](https://i.imgur.com/ka100M7.png)
+
 Second Upgrade (RS56-OBA)
 --------------------------
+_Soon_
