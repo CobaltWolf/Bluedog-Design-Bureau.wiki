@@ -52,17 +52,7 @@ The Guidance and Control Module provides RCS for three axis control. The interio
 up to 0.9375m wide, such as a Star 48 or Super HAPS. There are two interior node positions, recessed
 and flush mount, and the variable height interstage part adds up to 0.8 meters of vertical space.
 
-Minotaur 3, 4, 4+, 5, and 6...
-
 ![Minotaur 4+](img/Minotaur_4plus.png)
-
-The GCA with a Star 48 attached to the Inner Node.
-
-![GCA Inner Node](img/GCA_InnerNode.gif)
-
-The GCA Inner Diameter.
-
-![GCA Inner Diameter](img/GCA_InnerDiameter.gif)
 
 
 Athena (Minerva)
