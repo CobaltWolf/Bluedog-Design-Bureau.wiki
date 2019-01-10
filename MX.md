@@ -43,12 +43,14 @@ a small Liquid Fuel engine for insertion maneuvers or a little extra delta-V.
 Minotaur (Pulgasari)
 --------------------------
 
-Minotaur is built from decommisioned Peacekeeper missiles. The first three stages
+Minotaur is built from decommissioned Peacekeeper missiles. The first three stages
 are unmodified (but usually painted white instead of black), and the stage 4 Post Boost Vehicle
-is replaced by the Guidance and Control Assembly. The GCA provides RCS for three axis 
-control. It has no propulsion of it's own, but the interior is hollow and can mount parts
-up to 0.9375m wide. There are two interior node positions, recessed and flush mount, and a variable height interstage
-part adds up to 0.8 meters of vertical space.
+is replaced by the Guidance and Control Assembly. The GCA consists of the Guidance and Control Module,
+an optional propulsion unit, and an interstage.
+
+The Guidance and Control Module provides RCS for three axis control. The interior is hollow and can mount parts
+up to 0.9375m wide, such as a Star 48 or Super HAPS. There are two interior node positions, recessed
+and flush mount, and the variable height interstage part adds up to 0.8 meters of vertical space.
 
 Minotaur 3, 4, 4+, 5, and 6...
 
