@@ -11,7 +11,7 @@ Both 2.5 meter and 3.5 meter fairings are available.
 
 Atlas V versions are refered to by a 3 digit number. The first digit is the fairing size,
 4 for 2.5m and 5 for 3.5m (4m and 5m in real life). The second digit is the number of
-boosters, 0-5. The thrust digit is the number of engines on the Centaur, typically 1.
+boosters, 0-5. The third digit is the number of engines on the Centaur, typically 1.
 An Atlas V 551 would be a 3.5m fairing, 5 AJ-60A's, and a single engine Centaur.
 
 The Atlas V Heavy launch vehicle is also available, using three Common Core Boosters
