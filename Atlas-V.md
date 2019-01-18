@@ -34,7 +34,7 @@ pin on the booster with the holes on the core. Due to the asymmetric layout of t
 boosters they should be place either singly or in pairs using mirror symmetry mode.
 Holding down the shift key will allow finer placement using angle snap.
 
-To will minimize the destablizing effect of the asymmetric layout, the core should
+To minimize the destablizing effect of the asymmetric layout, the core should
 be rotated so the side with the most boosters is on top when in flight.
 
 ![Booster layout](img/Atlas_V_Boosters.png)
