@@ -29,7 +29,7 @@ The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas 
 
 ![Common Core](img/Atlas_V_Core.png)
 
-There are 5 AJ-60A mounting positions around the base of the core. Align the bottom
+There are five AJ-60A mounting positions around the base of the core. Align the bottom
 pin on the booster with the holes on the core. Due to the asymmetric layout of the
 boosters they should be place either singly or in pairs using mirror symmetry mode.
 Holding down the shift key will allow finer placement using angle snap.
@@ -39,6 +39,6 @@ be rotated so the side with the most boosters is on top when in flight.
 
 ![Booster layout](img/Atlas_V_Boosters.png)
 
-An Atlas V 551 and 411. (Replace image - 4xx interstage too tall).
+An Atlas V 551 and 411.
 
 ![Atlas V](img/Atlas_V_551_411.png)
