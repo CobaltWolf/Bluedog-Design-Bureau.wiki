@@ -9,7 +9,7 @@
 * [Early Rockets](Early-Rockets)
 * [MX](MX)
 * [Scout](Scout)
-* [Thor] (Thor)
+* [Thor](Thor)
 * [Titan](Titan)
 * [Upper Stages](Upper-Stages)
 * [Launch Vehicle Technical Data](Launch-Vehicle-Technical-Data)
