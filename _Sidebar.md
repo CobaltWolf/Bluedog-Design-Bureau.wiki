@@ -8,6 +8,7 @@
 * [Atlas V](Atlas-V)
 * [Early Rockets](Early-Rockets)
 * [MX](MX)
+* [Scout](Scout)
 * [Titan](Titan)
 * [Upper Stages](Upper-Stages)
 * [Launch Vehicle Technical Data](Launch-Vehicle-Technical-Data)
