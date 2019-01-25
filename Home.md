@@ -35,11 +35,10 @@ Confused about how to build the rockets?
    * Centaur
 
 
-### Vessels
-- - - -
-* [Early Craft](Early-Craft)
-* [Kane (Apollo)](Kane-(Apollo))
-* [Skylab](Vessels-Skylab)
+* Vessels
+   * [Early Craft](Early-Craft)
+   * [Kane (Apollo)](Kane-(Apollo))
+   * [Skylab](Vessels-Skylab)
 
 These aren't the only ways you can assemble the parts, Feel free to let your imaginations run wild, and create whatever you want. These instructions are for building real-life historical (and some alternate-historical) designs.
 
