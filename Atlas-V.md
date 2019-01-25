@@ -24,8 +24,8 @@ The 400 and 500 series Atlas V use a Centaur V (Common Centaur) as the second st
 
 ![Fairings](img/Atlas_V_5vs4.png)
 
-The Common Core Booster consists of three parts. The upper and lower tanks and the engine.
-The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas V.
+The Common Core Booster consists of four parts. The upper and lower tanks and the engine.
+The RD-180 engine has multiple meshes. The 2.5 meter with pipe is used on Atlas V. 6 Star-5F retro motors should be placed on the intertank, aligning the nozzles with the shrouds modeled into the lower core tank.
 
 ![Common Core](img/Atlas_V_Core.png)
 
