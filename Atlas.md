@@ -46,6 +46,29 @@ Construction: B M M Centaur D
 ![Parts](img/Atlas-LR79-5.png)
 _LV3-A, LV3-B, and LV3-C_
 
+Atlas-Vega (Vejur)
+------------------
+
+An unflown proposal, Atlas-Vega was eventually dropped in favor of Agena and Centaur.
+The Atlas stage is an LV3-C.
+Vega is the second stage using the same balloon tank construction as Atlas, powered
+by a Vanguard first stage engine with a large vaccuum nozzle. In the three stage variant,
+a JPL 6K stage taken from Juno IV (Chryslus) would be added.
+
+Since boiloff is not an issue with these stages, this is a viable setup for deep space
+missions.
+
+![Parts](img/Atlas-Vega-Parts.png)
+
+Use the "vega" tag to locate the Vega parts, and the "juno" tag to locate the 6K stage
+parts. Vega is a drop in replacement for Centaur and uses the same interstage and
+fairing base. The fairing base is placed under the Avionics Unit, just like Centaur.
+The 6K stage is just the angled tank and engine, plus 4x Micro RCS Booms.
+
+![Atlas Vega](img/Atlas-Vega.png)
+_Atlas-Vega 2 Stage and 3 Stage_
+
+
 First Upgrade (LR79-7)
 --------------------------
 
