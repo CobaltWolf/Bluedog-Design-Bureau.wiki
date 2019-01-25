@@ -12,9 +12,9 @@
    * Mercury-Redstone
    * [Early Rockets](Early-Rockets)
 * 1.5m
-   * Jupiter/Juno II-V
-   * [MX](MX)
-   * [Thor](Thor)
+   * Jupiter/Juno II-IV
+   * [MX/Minotaur/Athena](MX)
+   * [Thor/Delta](Thor)
 * 1.875m
    * [Atlas](Atlas)
       * [Atlas Payload Performance](Atlas-Payload-Performance)
