@@ -1,6 +1,6 @@
 ![Bluedog-Design-Bureau](SaturnV_Banner.png)
 
-### [FAQ](FAQ) :question:
+### [Frequently asked questions](FAQ)
 
 - - - -
 
