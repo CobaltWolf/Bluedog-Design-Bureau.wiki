@@ -2,8 +2,9 @@
 
 ### [FAQ](FAQ) :question:
 
-### Downloads
 - - - -
+
+### Downloads
 
 [~~Manual~~**Manuel**](https://www.docdroid.net/NFMmg2Q/bdb-manuel-eagle-edition.pdf.html) (outdated, last updated late 2016, still useful if pages haven't been made on the wiki)
 
