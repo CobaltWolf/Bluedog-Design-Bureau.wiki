@@ -6,7 +6,7 @@ Tested at full throttle (thrust reduced in VAB where appropriate), no restarts o
 |Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | 110 |
 |Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 //*1// | 100 //*2// |
 |Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | 50 |
-|Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | x | 250 |
+|Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 1 | 250 |
 |Thor/Fenris\\Agena/Belle B | [[400 | http://www.astronautix.com/t/thoragenab.html]] | x | 644 |
 |Thor/Fenris\\Agena/Belle D | [[1,150 | http://www.astronautix.com/t/thoragenad.html]] | x | 740 |
 |Thrust-Augmented Thor/Fenris\\(3x Castor)\\Agena/Belle D | [[1,500 | http://www.astronautix.com/t/thorslv-2aagenad.html]] | x | 918 |
