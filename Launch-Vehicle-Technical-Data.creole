@@ -11,7 +11,7 @@ Tested at full throttle (thrust reduced in VAB where appropriate), no restarts o
 |Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 1,700 | 250 |
 |Thor/Fenris\\Agena/Belle B | [[400 | http://www.astronautix.com/t/thoragenab.html]] | 2,000 | 644 |
 |Thor/Fenris\\Agena/Belle D | [[1,150 | http://www.astronautix.com/t/thoragenad.html]] | 1,750 | 740 |
-|Thrust-Augmented Thor/Fenris\\(3x Castor)\\Agena/Belle D | [[1,500 | http://www.astronautix.com/t/thorslv-2aagenad.html]] | x | 918 |
+|Thrust-Augmented Thor/Fenris\\(3x Castor)\\Agena/Belle D | [[1,500 | http://www.astronautix.com/t/thorslv-2aagenad.html]] | 2,750 | 918 |
 |Thorad/Fenris\\(LT Thor, 3x Castor)\\Agena/Belle D | [[3,000 | http://www.astronautix.com/t/thoradslv-2gagenad.html]] | x | 1,256 |
 |Athena/Minerva 1 | [[820 | http://www.astronautix.com/a/athena-1.html]] | 1,580 | 776 |
 |Athena/Minerva 2 | [[2,065 | http://www.astronautix.com/a/athena-2.html]] | 2,550 | 1,580 |
