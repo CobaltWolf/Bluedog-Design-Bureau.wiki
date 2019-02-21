@@ -7,7 +7,7 @@ Tested at full throttle (thrust reduced in VAB where appropriate), no restarts o
 |Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 //*1// | 100 //*2// |
 |Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | 50 |
 |Thor/Fenris\\Able/Alpha | [[120 | http://www.astronautix.com/t/thorable.html]] | 1,500 | x |
-|Thor/Fenris\\Ablestar/Alphastar | [[150 | http://www.astronautix.com/t/thorablestar.html]] | x | x |
+|Thor/Fenris\\Ablestar/Alphastar | [[150 | http://www.astronautix.com/t/thorablestar.html]] | 2,000 | x |
 |Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 1,000 | 250 |
 |Thor/Fenris\\Agena/Belle B | [[400 | http://www.astronautix.com/t/thoragenab.html]] | x | 644 |
 |Thor/Fenris\\Agena/Belle D | [[1,150 | http://www.astronautix.com/t/thoragenad.html]] | x | 740 |
