@@ -1,6 +1,6 @@
 Payload capacity (kg)
 
-Tested at full throttle (thrust reduced in VAB where appropriate), no restarts on non-restartable engines, fairings held to > 60,000 meters. Fuel reduced where necessary when TWR limits payload.
+Tested at full throttle (thrust reduced in VAB where appropriate), no restarts on non-restartable engines, fairings held to > 60,000 meters. Fuel reduced where necessary when TWR limits payload. Payload placed into 100km circular orbit.
 
 |=Name |= Real LEO |= LKO |= LKO 3.0x |
 |Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | 110 |
