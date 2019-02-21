@@ -9,6 +9,10 @@ Thor
 
 Able, Ablestar, Agena, Delta, TAT, Burner, too many designs...
 
+The Thor (Fenris) Rockets use the Fenris-860 Adapter fuel tank, Fenris-880 Liquid fuel tank, Fenris-360 Liquid Fuel Tank, and the Fenris-215 "Odin" Liquid engine as a base. The Early rockets have a 4x Fenris-TF Aerodynamic Fins placed at 45 degree angles.
+
+The upper stages consist of either the Alpha, Alphastar, Belle A, Belle B, or Belle D with an appropriate adapter between them. 3x Dioscurl-1 Solid Rocket Boosters can be used depending on payload.
+
 Long Tank
 --------------
 
