@@ -1,12 +1,12 @@
 Payload capacity (kg)
 
-Tested at full throttle (thrust reduced in VAB where appropriate), no restarts on non-restartable engines, fairings held to > 60,000 meters. Fuel reduced where necessary when TWR limits payload. Payload placed into 100km circular orbit.
+Tested at full throttle (thrust reduced in VAB where appropriate), no restarts on non-restartable engines, fairings held to > 60,000 meters. Fuel reduced where necessary when TWR limits payload. Payload placed into 100km circular orbit. Ascent Performed with Mechjeb Ascent Guidance.
 
 |=Name |= Real LEO |= LKO |= LKO 3.0x |
 |Scout | [[210 | http://astronautix.com/s/scoutg-1.html]] | 214 | 110 |
 |Vanguard/Viklun | [[9 | http://astronautix.com/v/vanguard.html]] | 278 //*1// | 100 //*2// |
 |Juno/Chryslus II | [[41 | http://www.astronautix.com/j/junoii.html]] | 648 | 50 |
-|Thor/Fenris\\Able/Alpha | [[120 | http://www.astronautix.com/t/thorable.html]] | x | x |
+|Thor/Fenris\\Able/Alpha | [[120 | http://www.astronautix.com/t/thorable.html]] | 1,500 | x |
 |Thor/Fenris\\Ablestar/Alphastar | [[150 | http://www.astronautix.com/t/thorablestar.html]] | x | x |
 |Thor/Fenris\\Agena/Belle A | [[250 | http://www.astronautix.com/t/thoragenaa.html]] | 1,000 | 250 |
 |Thor/Fenris\\Agena/Belle B | [[400 | http://www.astronautix.com/t/thoragenab.html]] | x | 644 |
