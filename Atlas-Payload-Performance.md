@@ -17,7 +17,7 @@ The first Atlases were derived directly from ICBMs. Reduce the booster engines t
 **Atlas-B**
 Construction: B T
 
-
+![](https://imgur.com/pYOY9oi)
 
 **Atlas-D**
 Construction: B M T
