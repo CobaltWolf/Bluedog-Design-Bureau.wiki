@@ -10,6 +10,8 @@ You can find a detailed manual describing how to read these maps using a graphic
 
 It is highly recommended to read the Atlas performance manual before using the Δv maps. The manual also describes the mathematical procedures used to calculate the Δv capability. It is not necessary to understand the mathematics used to create the maps, but some users might want to know it. (It’s not rocket surgery) 
 
+the Δv maps all have quite big dimensions (9000 x 3000), so it is recommended to open them in a new tab.
+
 ICBM Generation (XLR-89-1)
 -------------------------
 The first Atlases were derived directly from ICBMs. Reduce the booster engines thrust to 80%
