@@ -120,6 +120,13 @@ Second Upgrade (RS56-OBA)
 **Atlas II**
 Atlas II is recommended for high energy orbits.
 Atlas II has a very narrow payload range due to its large amount of propellant (LFO). Without boosters, it can only lift 3.6t payload, anything heavier than that would result in a very small TWR at launch. However, its Centaur-II upper stage is very efficient, which substantially increase the delta-v budget.
+In this map, the payload mass includes the upper stage and fairings.
 ![](https://i.imgur.com/QGAnH0K.png)
+
+
+**Atlas IIAS**
+Atlas IIAS - without upper stage.
+In this map, the payload mass includes the upper stage and fairings.
+![](https://i.imgur.com/ITFqUJI.png)
 
 _Soon_
