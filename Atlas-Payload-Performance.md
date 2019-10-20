@@ -14,105 +14,111 @@ the Δv maps all have quite big dimensions (9000 x 3000), so it is recommended t
 
 ICBM Generation (XLR-89-1)
 -------------------------
-The first Atlases were derived directly from ICBMs. Reduce the booster engines thrust to 80%
+The first Atlases were derived directly from ICBMs. Reduce the booster engines thrust to 90%
 
 **Atlas-B**
 Construction: B T
 
-![](https://imgur.com/pYOY9oi.png)
+![](https://i.imgur.com/3hyy5er.png)
 
 **Atlas-D**
 Construction: B M T
 
-![](https://i.imgur.com/LDDCREw.png)
+![](https://i.imgur.com/B9a5plq.png)
 
 **Atlas-D Able**
 Construction: B M T, Able (alpha)
 
-![](https://i.imgur.com/IuOvoL4.png)
+![](https://i.imgur.com/uL4GdY4.png)
 
 First Generation (LR79-5)
 -------------------------
 
 **LV-3A & LV3-B**
 Construction: B M T
-The title says LV-3A but the stack applies to both versions without upper stage.
-![](https://i.imgur.com/VjU7rgc.png)
+The title says LV-3B but the stack applies to both versions without upper stage.
+![](https://i.imgur.com/iRuoCPl.png)
 
 **LV-3A Agena-A**
 Construction: B M T Agena-A
 
-![](https://i.imgur.com/BklCdRwr.png)
+![](https://i.imgur.com/65NbeJV.png)
 
 **LV-3A Agena-B**
 Construction: B M T Agena-B
 
-![](https://i.imgur.com/KXWMWaY.png)
+![](https://i.imgur.com/5gr90QV.png)
 
 **LV-3A Agena-D**
 Construction: B M T Agena-D
 
-![](https://i.imgur.com/qSigjp4.png)
+![](https://i.imgur.com/HaL9ZNz.png)
 
 **LV-3C**
 Construction: B M M
 
-![](https://i.imgur.com/y6Ru4xZ.png)
+![](https://i.imgur.com/9qJOuGG.png)
 
 Construction: B M M Centaur-D
 
-![](https://i.imgur.com/SkmkRpc.png)
+![](https://i.imgur.com/GSmzTwS.png)
 
 **LV-3 Vega**
 Construction: B M M Vega
 
-![](https://i.imgur.com/KXzFBMp.png)
+![](https://i.imgur.com/wAtVpC9.png)
+This includes just the single stage vega, not the vega + JPL 6K
 
 First Upgrade (LR79-7)
 --------------------------
 **SLV-3**
 Construction: B M T
 
-![](https://i.imgur.com/S2XeH4z.png)
+![](https://i.imgur.com/EyIzhtD.png)
 
 **SLV-3 Agena-D**
 Construction: B M T Agena-D
 
-![](https://i.imgur.com/ytD4dTU.png)
+![](https://i.imgur.com/f57dnJe.png)
 
 **SLV-3 Burner-2**
 Construction: B M T Burner-2
 
-![](https://i.imgur.com/NWP9tcj.png)
+![](https://i.imgur.com/JmzZtFN.png)
+payloads smaller than 500kg are not shown to make the map easier to use, otherwise it gets too crowded with dV contour lines.
 
 **SLV-3A**
 Construction: B M S T
 
-![](https://i.imgur.com/TRmrqMA.png)
+![](https://i.imgur.com/DWJzvP0.png)
 
 **SLV-3A Agena-D**
 Construction: B M S T Agena-D
 
-![](https://i.imgur.com/G3oqXT2.png)
+![](https://i.imgur.com/xa2cFEW.png)
 
 **SLV-3B**
 Construction: B M M
 
-![](https://i.imgur.com/msWGONC.png)
+![](https://i.imgur.com/wWB4d52.png)
 
 Construction: B M M Agena D
 
-![](https://i.imgur.com/RPzrAdp.png)
+![](https://i.imgur.com/x8OZJq2.png)
 
 **SLV-3C**
 Construction: B M M Centaur D
 
-![](https://i.imgur.com/4DGALdx.png)
+![](https://i.imgur.com/0FgrKa7.png)
+
+**SLV-3D**
+Construction: B M M Centaur D1A
+![](https://i.imgur.com/07aRhYJ.png)
 
 **Atlas I**
 Construction: B M M S Centaur D-1A
 
-![](https://i.imgur.com/6eimi7L.png)
+![](https://i.imgur.com/iOUnqU3.png)
 
 Second Upgrade (RS56-OBA)
 --------------------------
@@ -120,13 +126,18 @@ Second Upgrade (RS56-OBA)
 **Atlas II**
 Atlas II is recommended for high energy orbits.
 Atlas II has a very narrow payload range due to its large amount of propellant (LFO). Without boosters, it can only lift 3.6t payload, anything heavier than that would result in a very small TWR at launch. However, its Centaur-II upper stage is very efficient, which substantially increase the delta-v budget.
-In this map, the payload mass includes the upper stage and fairings.
-![](https://i.imgur.com/QGAnH0K.png)
-
+The delta V difference between the Atlas II and Atlas IIA isn't very big as the payload fairing mass IS included in the payload mass.
+without upper stage:
+![](https://i.imgur.com/z4isAcD.png)
+with upper stage:
+![](https://i.imgur.com/vlm6am2.png)
 
 **Atlas IIAS**
 Atlas IIAS - without upper stage.
 In this map, the payload mass includes the upper stage and fairings.
 ![](https://i.imgur.com/ITFqUJI.png)
+with upper stage:
+![](https://i.imgur.com/h3h1yuu.png)
 
-_Soon_
+**Atlas III**
+This one doesn't use a stage and half design, so KSP can calculate accurately its delta V
