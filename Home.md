@@ -1,6 +1,13 @@
-![Bluedog-Design-Bureau](SaturnV_Banner.png)
+![](https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/SaturnV_Banner.png)
+
+- - - -
 
 ### [Frequently asked questions](FAQ)
+
+- - - -
+
+### [**Friznit's Unofficially Official BDB Wiki**](https://github.com/friznit/Unofficial-BDB-Wiki/wiki) This is now the most up to date manual for BDB builds.
+ 
 
 - - - -
 
@@ -14,4 +21,4 @@
 
 [Github - Latest Files](https://github.com/CobaltWolf/Bluedog-Design-Bureau/archive/master.zip) (use with caution)
 
-![Bluedog-Design-Bureau](AgenaD_Banner.png)
+![](https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/AgenaD_Banner.png)
