@@ -140,4 +140,4 @@ with upper stage:
 ![](https://i.imgur.com/h3h1yuu.png)
 
 **Atlas III**
-This one doesn't use a stage and half design, so KSP can calculate accurately its delta V
+This one doesn't use a stage and half design, so KSP can calculate its delta V  accurately.
