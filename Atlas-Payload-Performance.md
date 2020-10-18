@@ -26,12 +26,12 @@ The first Atlases were derived directly from ICBMs. Reduce the booster engines t
 **Atlas-B**
 Construction: B T
 
-![]
+![](https://i.imgur.com/WpxufbC.png)
 
 **Atlas-D**
 Construction: B M T
 
-![]
+![](https://i.imgur.com/LkZq0wd.png)
 
 
 First Generation (LR79-5)
@@ -40,14 +40,17 @@ First Generation (LR79-5)
 **LV-3A & LV3-B**
 Construction: B M T
 
-![]
+![](https://i.imgur.com/zQCnPpS.png)
 
 **LV-3C**
 Construction: B M M
 
-![](https://i.imgur.com/9qJOuGG.png)
+![](https://i.imgur.com/1enYwhE.png)
 
+**LV3-D**
+Construction: B M C(1.5m conical adapter)
 
+![](https://i.imgur.com/719LXKS.png)
 
 First Upgrade (LR79-7)
 --------------------------
