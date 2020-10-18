@@ -57,38 +57,53 @@ First Upgrade (LR79-7)
 **SLV-3**
 Construction: B M T
 
-![]
+![](https://i.imgur.com/GtwFMgO.png)
 
 **SLV-3A**
 Construction: B M S T
 
-![]
+![](https://i.imgur.com/X4LT8p0.png)
 
-**SLV-3B**
+**SLV-3B, C and D**
 Construction: B M M
 
-![]
+![](https://i.imgur.com/f9LyNNo.png)
+
+**SLV-3E**
+Construction: B M S C
+
+![](https://i.imgur.com/yXLuMCQ.png)
+
+**Atlas E/F**
+Construction: B M
+
+![](https://i.imgur.com/t0awZup.png)
 
 **Atlas I**
 Construction: B M M S
 
-![]
+![](https://i.imgur.com/eA9rZAN.png)
 
 Second Upgrade (RS56-OBA)
 --------------------------
 
 **Atlas II**
 Atlas II is recommended for high energy orbits.
-Atlas II has a very narrow payload range due to its large amount of propellant (LFO). Without boosters, it can only lift 3.6t payload, anything heavier than that would result in a very small TWR at launch. However, its Centaur-II upper stage is very efficient, which substantially increase the delta-v budget.
-The delta V difference between the Atlas II and Atlas IIA isn't very big as the payload fairing mass IS included in the payload mass.
-without upper stage:
+Atlas II has a very narrow payload range due to its large amount of propellant (LFO).
+Construction: B M M M
 
+![](https://i.imgur.com/u9XbACC.png)
 
 **Atlas IIAS**
-Atlas IIAS - without upper stage.
-In this map, the payload mass includes the upper stage and fairings.
-![](https://i.imgur.com/ITFqUJI.png)
+Construction: B M M M + 4x Dioscuri-4A (Castor-IVA)
 
+![](https://i.imgur.com/qWxlXUA.png)
+
+**Atlas IIA2**
+Proposed variant with 2 SRBs only
+Construction: B M M M + 2x Dioscuri-4A (Castor-IVA)
+
+![](https://i.imgur.com/6PlNtnw.png)
 
 **Atlas III**
 This one doesn't use a stage and half design, so KSP can calculate its delta V  accurately.
