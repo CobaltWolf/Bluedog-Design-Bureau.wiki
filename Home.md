@@ -17,6 +17,6 @@
 
 [Github - Releases](https://github.com/CobaltWolf/Bluedog-Design-Bureau/releases)
 
-[Github - Latest Files](https://github.com/CobaltWolf/Bluedog-Design-Bureau/archive/master.zip) (use with caution)
+[Github - Latest Files](https://github.com/CobaltWolf/Bluedog-Design-Bureau/tree/1.14-Development) (use with caution)
 
 ![](https://github.com/CobaltWolf/Bluedog-Design-Bureau/wiki/AgenaD_Banner.png)
